@@ -1,0 +1,136 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: antiquewhite;
+}
+header{
+    background-color:rgba(104, 94, 92, 0.8);
+    height: 80px;
+    width: 100%;
+    position: fixed;
+}
+h1{
+   color: white;
+   position:absolute;
+   left: 120px;
+   top: 0;
+   line-height: 80px;
+   background-image: url(image/logo.svg);
+   background-size: cover;
+   background-position: center;
+   width: 350px;
+   text-indent: -99999999px;
+}
+header ul{
+    position: absolute;
+    right: 5vw;
+    top: 0;
+    line-height: 80px;
+}
+header li{
+display: inline;
+margin-right: 4vw;
+}
+header a{
+    color: white;
+    text-decoration: none;
+}
+header a:hover{
+color: aqua;
+text-decoration:underline;
+}
+.news{
+background-color: antiquewhite;
+color: rgb(252, 252, 252);
+height: 95vh;
+background-image: url(image/BG.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+}
+.news h2{
+font-size: 60px;
+margin-top: 60px;
+}
+.news p{
+color: #f30909;
+font-size: 18px;
+margin: 25px 0;
+}
+.news a{
+color: #0d09f7;
+text-decoration: none;
+border: 1px solid #fffafa;
+padding: 10px 20px;
+border-radius: 5px;
+}
+.slogan{
+background-color: rgb(18, 11, 83);
+color: #fffdfd;
+height: 250px;
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: 50px;
+line-height: 1.8em;
+}
+footer{
+background-color: rgb(0, 0, 0);
+color: #fffdfd;
+height: 60px;
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: 14px;
+}
+.shop{
+    display: flex;
+}
+.shop img{
+width: 50%;
+}
+.into{
+width: 50%;
+display: flex;
+background-color: #fffafa;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+}
+.into h2{
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+.into p{
+text-align: center;
+line-height: 2em;
+}
+.product{
+display: flex;
+justify-content: space-between;
+background-color: #fffdfd;
+align-items: center;
+padding: 100px 180px 80px;
+}
+.product div{
+width: 300px;
+text-align: center;
+}
+.product img{
+width: 100%;
+border-radius: 10px;
+}
+.product h3{
+    font-size: 20px;
+    margin: 20px 0;
+}
+.product p{
+    font-size: 16px;
+    line-height: 2em;
+}
